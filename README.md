@@ -47,6 +47,8 @@ tar xzf Kosmos-Hub-linux.tar.gz
 
 On a phone the Hub shows the Community, your messages, news, patch notes, progress and the dev log, even without a connection once they were loaded. **Project Kosmos itself plays on Windows and Linux only.** The Hub tells you when a new Hub is out, and Android asks you before it is installed.
 
+**Camera:** the app asks for it only when you press "Read it with the camera" to sign in with a code. No picture is kept or sent, and the app works without it.
+
 ## Community: bugs, suggestions, talk, messages
 
 <img src="media/community.jpg" width="100%" alt="A bug report with an answer of the developer in the Kosmos Hub">
@@ -54,13 +56,14 @@ On a phone the Hub shows the Community, your messages, news, patch notes, progre
 - **Report bugs, suggest things, talk,** on the computer and on the phone. Answer, and vote for what matters to you.
 - **You see what becomes of it:** seen, planned, being worked on, fixed.
 - **Your F8 notes with one click:** what you wrote in the game with F8 can be sent from the Hub, to the developer alone or to everybody. You see all of it before it goes out.
+- **Your name on a second device:** one device shows a QR code and 8 letters, the other one reads or types them. A code is good for one device and two minutes. Under "Signed-in devices" you can sign a device out from afar.
 - **Write to each other:** private messages to one person, or a group of up to 50. They arrive at once while the Hub is open.
 - **You decide who may write to you.** Somebody new lands under Requests: accept, delete or block.
 - **What to know about messages:** they travel encrypted and lie on our server for 12 months. They are not end-to-end encrypted. The developer and the helpers see only what somebody in the talk reports, with up to ten messages around it.
 - **Safe copy:** a copy of the Community is made every night, in case the server breaks. Deleted words are gone from the Community at once, the copy forgets them after 30 days. Private messages are not in it, only what somebody reported.
 
 <img src="media/messages.jpg" width="100%" alt="A private talk in the Kosmos Hub">
-- **Reading needs nothing.** To write you pick a name. No mail address, no password: you get a recovery code, and with it you sign in on your other devices. Keep it safe, nobody can make it again for you.
+- **Reading needs nothing.** To write you pick a name. No mail address, no password: you get a recovery code, and with it you get back in if you lose all your devices. Keep it safe, nobody can make it again for you.
 - **Be kind.** What is not can be reported, and the developer and the helpers look at it.
 
 ## Tell us what you find: press F8
