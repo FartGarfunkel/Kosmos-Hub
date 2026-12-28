@@ -45,7 +45,16 @@ tar xzf Kosmos-Hub-linux.tar.gz
 3. The first time, Android says that your browser may not install apps yet. Tap **Settings**, switch on **Allow from this source** and go back.
 4. Tap **Install**, then **Open**.
 
-On a phone the Hub shows news, patch notes, progress and the dev log, even without a connection once they were loaded. **Project Kosmos itself plays on Windows and Linux only.** The Hub tells you when a new Hub is out, and Android asks you before it is installed.
+On a phone the Hub shows the Community, news, patch notes, progress and the dev log, even without a connection once they were loaded. **Project Kosmos itself plays on Windows and Linux only.** The Hub tells you when a new Hub is out, and Android asks you before it is installed.
+
+## Community: bugs, suggestions, talk
+
+<img src="media/community.jpg" width="100%" alt="A bug report with an answer of the developer in the Kosmos Hub">
+
+- **Report bugs, suggest things, talk,** on the computer and on the phone. Answer, and vote for what matters to you.
+- **You see what becomes of it:** seen, planned, being worked on, fixed.
+- **Reading needs nothing.** To write you pick a name. No mail address, no password: you get a recovery code, and with it you sign in on your other devices. Keep it safe, nobody can make it again for you.
+- **Be kind.** What is not can be reported, and the developer and the helpers look at it.
 
 ## Tell us what you find: press F8
 
@@ -53,7 +62,7 @@ While you play, press **F8** whenever something feels good, wrong or broken. The
 
 - Write one or two sentences: what you did, and what happened.
 - Good things count too. Then we know what to keep.
-- The notes stay on your computer until you send them to us. You find them like this: in the Hub, **More**, then **Open its folder**, then `versions`, the version you played, `projects`, `game`, `saves`, `feedback`. Send us that folder. Updates leave it alone.
+- The notes stay on your computer until you send them to us. You find them in the Hub: **More** beside the game, then **Your F8 notes**. You can also write what you found under **Community**.
 
 ## What the Hub does
 
@@ -62,8 +71,9 @@ While you play, press **F8** whenever something feels good, wrong or broken. The
 - **A new version is not better for you?** Go back to the one before with a few clicks.
 - **News, patch notes, progress and the dev log** of every game, with pictures.
 - **New games appear by themselves,** and the Hub keeps itself up to date.
-- It sends nothing about you. It only asks our two pages here for new versions.
-- **On your phone:** the Android app shows news, patch notes, progress and the dev log to read on the way.
+- It asks our two pages here for new versions, and tells them nothing about you. The Community has a server of its own: what it stores about you stands in the Hub, in plain words, before your first post.
+- **Nothing is downloaded while you play.**
+- **On your phone:** the Android app shows the Community, news, patch notes, progress and the dev log to read on the way.
 
 <img src="media/page.jpg" width="100%" alt="The page of a game in the Kosmos Hub">
 
