@@ -11,6 +11,7 @@ The launcher for our games, starting with **[Project Kosmos](https://github.com/
 | **Windows** | **[Kosmos-Hub-Setup.exe](https://github.com/FartGarfunkel/Kosmos-Hub/releases/latest/download/Kosmos-Hub-Setup.exe)** (109 MB) |
 | **Windows, without installing** | [Kosmos-Hub-windows.zip](https://github.com/FartGarfunkel/Kosmos-Hub/releases/latest/download/Kosmos-Hub-windows.zip) (150 MB) |
 | **Linux** | **[Kosmos-Hub-linux.tar.gz](https://github.com/FartGarfunkel/Kosmos-Hub/releases/latest/download/Kosmos-Hub-linux.tar.gz)** (122 MB) |
+| **Linux, one file** | [Kosmos-Hub.AppImage](https://github.com/FartGarfunkel/Kosmos-Hub/releases/latest/download/Kosmos-Hub.AppImage): right-click it, Properties, allow it to run, then open it |
 | **Android** (8 or newer) | **[Kosmos-Hub.apk](https://github.com/FartGarfunkel/Kosmos-Hub/releases/latest/download/Kosmos-Hub.apk)** (0.8 MB) |
 
 **This is INDEV: in development, and early.** The Hub and the game are both young. A lot works already, a lot is still missing, and some things will break.
