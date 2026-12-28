@@ -45,14 +45,19 @@ tar xzf Kosmos-Hub-linux.tar.gz
 3. The first time, Android says that your browser may not install apps yet. Tap **Settings**, switch on **Allow from this source** and go back.
 4. Tap **Install**, then **Open**.
 
-On a phone the Hub shows the Community, news, patch notes, progress and the dev log, even without a connection once they were loaded. **Project Kosmos itself plays on Windows and Linux only.** The Hub tells you when a new Hub is out, and Android asks you before it is installed.
+On a phone the Hub shows the Community, your messages, news, patch notes, progress and the dev log, even without a connection once they were loaded. **Project Kosmos itself plays on Windows and Linux only.** The Hub tells you when a new Hub is out, and Android asks you before it is installed.
 
-## Community: bugs, suggestions, talk
+## Community: bugs, suggestions, talk, messages
 
 <img src="media/community.jpg" width="100%" alt="A bug report with an answer of the developer in the Kosmos Hub">
 
 - **Report bugs, suggest things, talk,** on the computer and on the phone. Answer, and vote for what matters to you.
 - **You see what becomes of it:** seen, planned, being worked on, fixed.
+- **Write to each other:** private messages to one person, or a group of up to 50. They arrive at once while the Hub is open.
+- **You decide who may write to you.** Somebody new lands under Requests: accept, delete or block.
+- **What to know about messages:** they travel encrypted and lie on our server for 12 months. They are not end-to-end encrypted. The developer and the helpers see only what somebody in the talk reports, with up to ten messages around it.
+
+<img src="media/messages.jpg" width="100%" alt="A private talk in the Kosmos Hub">
 - **Reading needs nothing.** To write you pick a name. No mail address, no password: you get a recovery code, and with it you sign in on your other devices. Keep it safe, nobody can make it again for you.
 - **Be kind.** What is not can be reported, and the developer and the helpers look at it.
 
@@ -73,7 +78,7 @@ While you play, press **F8** whenever something feels good, wrong or broken. The
 - **New games appear by themselves,** and the Hub keeps itself up to date.
 - It asks our two pages here for new versions, and tells them nothing about you. The Community has a server of its own: what it stores about you stands in the Hub, in plain words, before your first post.
 - **Nothing is downloaded while you play.**
-- **On your phone:** the Android app shows the Community, news, patch notes, progress and the dev log to read on the way.
+- **On your phone:** the Android app has the Community and your messages, and shows news, patch notes, progress and the dev log. When it is closed, it looks for new messages about every six hours.
 
 <img src="media/page.jpg" width="100%" alt="The page of a game in the Kosmos Hub">
 
