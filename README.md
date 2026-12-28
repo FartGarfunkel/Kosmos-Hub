@@ -53,9 +53,11 @@ On a phone the Hub shows the Community, your messages, news, patch notes, progre
 
 - **Report bugs, suggest things, talk,** on the computer and on the phone. Answer, and vote for what matters to you.
 - **You see what becomes of it:** seen, planned, being worked on, fixed.
+- **Your F8 notes with one click:** what you wrote in the game with F8 can be sent from the Hub, to the developer alone or to everybody. You see all of it before it goes out.
 - **Write to each other:** private messages to one person, or a group of up to 50. They arrive at once while the Hub is open.
 - **You decide who may write to you.** Somebody new lands under Requests: accept, delete or block.
 - **What to know about messages:** they travel encrypted and lie on our server for 12 months. They are not end-to-end encrypted. The developer and the helpers see only what somebody in the talk reports, with up to ten messages around it.
+- **Safe copy:** a copy of the Community is made every night, in case the server breaks. Deleted words are gone from the Community at once, the copy forgets them after 30 days. Private messages are not in it, only what somebody reported.
 
 <img src="media/messages.jpg" width="100%" alt="A private talk in the Kosmos Hub">
 - **Reading needs nothing.** To write you pick a name. No mail address, no password: you get a recovery code, and with it you sign in on your other devices. Keep it safe, nobody can make it again for you.
