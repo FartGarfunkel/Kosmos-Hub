@@ -56,6 +56,7 @@ On a phone the Hub shows the Community, your messages, news, patch notes, progre
 - **Report bugs, suggest things, talk,** on the computer and on the phone. Answer, and vote for what matters to you.
 - **You see what becomes of it:** seen, planned, being worked on, fixed.
 - **Your F8 notes with one click:** what you wrote in the game with F8 can be sent from the Hub, to the developer alone or to everybody. You see all of it before it goes out.
+- **Pictures in posts and answers:** up to three, by button, Ctrl+V or drop, on the phone with its own picture chooser. Your device draws them anew before sending, so the place and the camera are not in them. Deleted pictures are gone at once.
 - **Your name on a second device:** one device shows a QR code and 8 letters, the other one reads or types them. A code is good for one device and two minutes. Under "Signed-in devices" you can sign a device out from afar.
 - **Write to each other:** private messages to one person, or a group of up to 50. They arrive at once while the Hub is open.
 - **You decide who may write to you.** Somebody new lands under Requests: accept, delete or block.
